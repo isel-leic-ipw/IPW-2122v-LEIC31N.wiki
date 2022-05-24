@@ -12,6 +12,10 @@
 ## [Assignment 2](IPW_IP-2122-2-A2)
 
 * **Due date**: 23/05/2022 - 23h59m
-* **Delivery mode**: Create a tag named <u>**KOMER-1**</u> in the individual repository.
+* **Delivery mode**: Create a tag named <u>**KOMER-1**</u> in the group repository.
 
 ---
+## [Assignment 3](IPW_IP-2122-2-A3)
+
+* **Due date**: 06/06/2022 - 23h59m
+* **Delivery mode**: Create a tag named <u>**KOMER-2**</u> in the group repository.
